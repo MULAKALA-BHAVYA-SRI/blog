@@ -25,7 +25,8 @@ The application focuses on simplicity, responsiveness, and efficient content man
 ---
 
 ## Project Structure
-```blog/
+```
+blog/
 ├── assets/
 ├── config/
 ├── modules/
