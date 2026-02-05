@@ -1,0 +1,36 @@
+body { 
+    background-color: lavender; 
+}
+.navbar .nav-link {
+    color: #000; 
+}
+
+.navbar .nav-link:hover {
+    color: #FFA07A; 
+}
+
+.navbar .navbar-brand {
+    color: #000; 
+}
+
+.navbar .navbar-brand:hover {
+    color: #FFA07A; 
+}
+.card { 
+    margin: 15px; 
+    margin-bottom: 20px;
+    height: min-content;
+}
+.navbar { 
+    background-color: #D8BFD8; 
+}
+.navbar-brand img { 
+    width: 50px;
+    height: 40px; 
+}
+.container { 
+    margin-top: 50px; 
+}
+.post-image { 
+    width: 100%; height: auto; max-height: 400px; object-fit: cover; 
+}
